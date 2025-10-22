@@ -1,0 +1,65 @@
+<!--
+=== KICK CHAT LEADERBOARD OVERLAY FOR OBS ===
+
+SETUP INSTRUCTIONS FOR OBS BROWSER SOURCE:
+
+1. In OBS, add a new Browser Source
+2. Set URL to: file:///C:/Users/ramno/Desktop/pinned2/leaderboard.html?channel=YOUR_CHANNEL_NAME
+   (Replace YOUR_CHANNEL_NAME with your actual Kick channel name)
+   
+   Example: file:///C:/Users/ramno/Desktop/pinned2/leaderboard.html?channel=xqc
+
+3. Set Width: 1920, Height: 1080 (or your stream resolution)
+
+4. IMPORTANT OBS SETTINGS:
+   ✅ Check "Shutdown source when not visible" 
+   ✅ Check "Refresh browser when scene becomes active"
+
+5. COMMANDS (Moderators/Hosts only):
+   - !add NAME - Add player to leaderboard
+   - !remove NAME - Remove player from leaderboard
+   - !addpoints NAME AMOUNT - Add points to player's score
+   - !minuspoints NAME AMOUNT - Subtract points from player's score
+
+6. TROUBLESHOOTING:
+   - Right-click the source → "Refresh" if it doesn't load
+   - Check browser console: Right-click → "Interact" → F12
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kick Leaderboard Overlay</title>
+    <link rel="stylesheet" href="components/leaderboard/styles.css">
+</head>
+<body>
+    <div id="leaderboard-container">
+        <div class="leaderboard-header">
+            <h1 class="company-title">TAEMIN COMPANY</h1>
+        </div>
+        <div class="leaderboard-table-wrapper">
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th class="col-rank">RANK</th>
+                        <th class="col-name">NAME</th>
+                        <th class="col-score">SCORE</th>
+                        <th class="col-total">TOTAL</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboard-body">
+                    <!-- Rows will be dynamically added here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="components/websocket/websocket.js"></script>
+    <script src="components/leaderboard/leaderboard.js"></script>
+    <script src="components/chat-parser/chat-parser.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+

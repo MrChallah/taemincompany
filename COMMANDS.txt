@@ -1,0 +1,107 @@
+╔══════════════════════════════════════════════════════════╗
+║       KICK LEADERBOARD - QUICK COMMAND REFERENCE        ║
+║                                                          ║
+║  📋 KEEP THIS HANDY DURING STREAMS! 📋                  ║
+╚══════════════════════════════════════════════════════════╝
+
+🔐 WHO CAN USE: Moderators & Broadcaster Only
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 ADD / REMOVE PLAYERS
+
+  !add NAME
+  └─ Adds player to leaderboard
+     Example: !add JENNY
+  
+  !remove NAME
+  └─ Removes player from leaderboard
+     Example: !remove JENNY
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+➕ MANAGE POINTS
+
+  !addpoints NAME AMOUNT
+  └─ Adds points to player
+     Example: !addpoints JENNY 10000
+     Example: !addpoints BALLER 500
+  
+  !minuspoints NAME AMOUNT
+  └─ Removes points from player
+     Example: !minuspoints JENNY 5000
+     Example: !minuspoints AKI 100
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 QUICK TIPS
+
+  • Commands are case-insensitive
+  • Player names are auto-CAPITALIZED
+  • If player doesn't exist, !addpoints will create them
+  • Leaderboard auto-saves every 10 seconds
+  • Rankings update automatically by TOTAL points
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 COMMON WORKFLOWS
+
+  START OF STREAM:
+  !add PLAYER1
+  !add PLAYER2
+  !add PLAYER3
+
+  DURING GAME:
+  !addpoints PLAYER1 100
+  !addpoints PLAYER2 150
+
+  WINNER:
+  !addpoints PLAYER1 1000
+
+  FIX MISTAKE:
+  !minuspoints PLAYER2 50
+
+  REMOVE INACTIVE:
+  !remove PLAYER3
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 LEADERBOARD DISPLAY
+
+  RANK → Player's position (1st, 2nd, 3rd, etc.)
+  NAME → Player's name (uppercase)
+  SCORE → Current round/session score
+  TOTAL → Cumulative total points (used for ranking)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️ IMPORTANT NOTES
+
+  • Only visible to YOU in OBS (not in Kick itself)
+  • Data persists between stream sessions
+  • Commands only work for mods/broadcaster
+  • Updates happen instantly
+  • Top 3 players get special highlighting
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠️ TROUBLESHOOTING
+
+  Not updating?
+  → Right-click OBS source → Refresh
+  
+  Need to reset everything?
+  → Right-click source → Interact → F12
+  → Type: clearLeaderboard()
+  
+  Check if working?
+  → Right-click source → Interact → F12
+  → Look for connection status in console
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📍 FILE LOCATION:
+   C:\Users\ramno\Desktop\pinned2\leaderboard.html
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
